@@ -1,0 +1,38 @@
+# Entorno Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Pytest
+.pytest_cache/
+
+# Entornos de desarrollo
+.vscode/
+.idea/
+
+# Datos originales y procesados
+data/raw/
+data/processed/
+
+# Datos temporales de streaming
+data/streaming/entrada/
+data/streaming/checkpoint/
+data/streaming/lotes_preparados/
+
+# Modelos entrenados
+models/
+
+# Resultados generados de Spark
+reports/streaming/
+reports/predicciones_test/
+*.parquet
+
+# Archivos comprimidos y temporales
+*.zip
+*.log
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
