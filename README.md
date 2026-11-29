@@ -99,13 +99,25 @@ No se han realizado imputaciones de valores ausentes ni se han eliminado automá
 ```text
 calidad-aire-malaga/
 ├── data/
+│   ├── README.md
 │   ├── raw/
+│   │   ├── NO2_HH_2024.csv
+│   │   ├── PM10_HH_2024.csv
+│   │   ├── actual/
+│   │   │   └── MA_20261123.csv
+│   │   └── maestros/
+│   │       └── datos_maestros_referencia/
+│   │           ├── Listado_estaciones.xlsx
+│   │           ├── Listado_parametros.xlsx
+│   │           └── Listado_tecnicas_de_medida.xlsx
 │   ├── processed/
 │   └── streaming/
 ├── src/
 ├── tests/
 │   └── test_funciones.py
 ├── reports/
+│   ├── graficos/
+│   └── graficos_sparkml/
 ├── models/
 ├── README.md
 ├── AGENTS.md
